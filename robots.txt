@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://devcraftsmanshipstudio.github.io/sitemap.xml
