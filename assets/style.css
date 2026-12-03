@@ -291,3 +291,11 @@ a[href^="mailto:"], .card-link small { overflow-wrap: anywhere; }
 .gallery::-webkit-scrollbar { display: none; }
 .gallery figure { margin: 0; flex: none; width: min(300px, 72vw); scroll-snap-align: center; }
 .gallery figcaption { margin-top: 12px; font-size: 17px; font-weight: 600; color: var(--label); text-align: center; }
+/* Transparent phone mockups: no light stage needed */
+.stage { background: none; border-radius: 0; overflow: visible; }
+.stage img { filter: drop-shadow(0 30px 60px rgba(0,0,0,.55)); }
+.hero-stage .stage { box-shadow: none; }
+.hero-stage .stage img { filter: drop-shadow(0 40px 90px rgba(142,124,255,.35)); }
+.app-tile .tile-shot img { aspect-ratio: auto; object-fit: contain; max-height: 440px; width: auto; margin: 0 auto; }
+.gallery figure .stage { height: 400px; }
+.gallery figure .stage img { height: 100%; width: auto; }
