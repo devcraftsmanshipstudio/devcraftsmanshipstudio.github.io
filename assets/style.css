@@ -278,3 +278,16 @@ a:focus-visible, .btn:focus-visible, summary:focus-visible { outline: 3px solid 
 .nav-links a.lang:hover { background: rgba(255,255,255,.08); }
 @media (max-width: 734px) { .nav-links a.lang { padding: 0 10px; } }
 a[href^="mailto:"], .card-link small { overflow-wrap: anywhere; }
+
+/* Real app visuals on light stages (Canva mockups have white backgrounds) */
+.stage { background: #F5F5F7; border-radius: var(--radius-l); overflow: hidden; display: grid; place-items: center; }
+.stage img { width: 100%; height: auto; }
+.hero-stage { width: min(420px, 86vw); margin: 56px auto 0; }
+.hero-stage .stage { border-radius: var(--radius-xl); box-shadow: 0 40px 100px rgba(142,124,255,.25); }
+.app-tile .tile-shot { margin-top: 32px; width: min(320px, 100%); border-bottom-left-radius: 0; border-bottom-right-radius: 0; transform: translate3d(0, calc((1 - var(--in, 0)) * 80px), 0); transition: transform .9s var(--ease); }
+.app-tile.in .tile-shot { --in: 1; }
+.app-tile .tile-shot img { aspect-ratio: 400 / 440; object-fit: cover; object-position: top; }
+.gallery { display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 0 max(20px, calc((100vw - var(--max)) / 2 + 32px)) 16px; scrollbar-width: none; }
+.gallery::-webkit-scrollbar { display: none; }
+.gallery figure { margin: 0; flex: none; width: min(300px, 72vw); scroll-snap-align: center; }
+.gallery figcaption { margin-top: 12px; font-size: 17px; font-weight: 600; color: var(--label); text-align: center; }
