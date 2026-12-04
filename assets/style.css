@@ -299,3 +299,10 @@ a[href^="mailto:"], .card-link small { overflow-wrap: anywhere; }
 .app-tile .tile-shot img { aspect-ratio: auto; object-fit: contain; max-height: 440px; width: auto; margin: 0 auto; }
 .gallery figure .stage { height: 400px; }
 .gallery figure .stage img { height: 100%; width: auto; }
+/* HD Figma mockups (transparent) */
+.gallery figure { width: auto; }
+.gallery figure .stage { height: clamp(340px, 52vw, 460px); }
+.hero-stage { width: min(460px, 86vw); }
+.hero-stage .stage img { max-height: 620px; width: auto; margin: 0 auto; }
+.gallery figure .stage { height: auto; display: block; }
+.gallery figure .stage img { height: clamp(340px, 52vw, 460px); width: auto; max-width: none; }
