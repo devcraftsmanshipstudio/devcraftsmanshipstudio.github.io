@@ -219,6 +219,10 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 /* Plans */
 .plans { display: grid; gap: 20px; }
 @media (min-width: 735px) { .plans { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 735px) { .plans.two { grid-template-columns: repeat(2, 1fr); max-width: 860px; margin: 0 auto; } }
+.prices { list-style: none; margin: 16px 0 0; padding: 0; }
+.prices li { display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-top: 1px solid var(--hair); }
+.prices strong { color: var(--label); white-space: nowrap; }
 .plan.featured { border-color: rgba(255, 201, 77, .5); background: linear-gradient(180deg, rgba(255,201,77,.08), var(--tile)); }
 
 /* Prose pages */
