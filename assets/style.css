@@ -307,7 +307,7 @@ a[href^="mailto:"], .card-link small { overflow-wrap: anywhere; }
 .gallery figure { width: auto; }
 .gallery figure .stage { height: clamp(340px, 52vw, 460px); }
 .hero-stage { width: min(460px, 86vw); }
-.hero-stage .stage img { max-height: 620px; width: auto; margin: 0 auto; }
+.hero-stage .stage img { height: 620px; aspect-ratio: 475 / 1000; width: auto; margin: 0 auto; }
 .gallery figure .stage { height: auto; display: block; }
 .gallery figure .stage img { height: clamp(340px, 52vw, 460px); width: auto; max-width: none; }
 /* BasketBallRules tile: full phone, not cropped, same height as the YATA mockup */
